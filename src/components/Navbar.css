@@ -1,0 +1,49 @@
+
+
+    .navbar {
+        background:  #4da9bd;
+        height: 80px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.3rem;
+        letter-spacing: 0.5px;
+    }
+
+
+
+
+    /**
+        Styles for the logo text.
+    */
+    .logo-text{
+        background: -webkit-linear-gradient(#01050a, #004360);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-size: 1.4rem;
+    }
+
+    /**
+        Styles for the navbar menu.
+
+
+
+    /**
+        Styles for the navbar links.
+    */
+    .nav-links {
+        color: black;
+        text-decoration: none;
+        padding: 0.5rem 1rem;
+    }
+
+
+    .nav-links:hover {
+        background: #222222;
+        border-radius: 6px;
+        transition: all 0.2s ease-out;
+    }
+
+    .nav-item{
+        color: black;
+    }
